@@ -2,9 +2,9 @@
 
 [Setup]
 AppName=iMazing
-AppVerName=iMazing 3.6.6.0
+AppVerName=iMazing 3.6.6.1
 AppId=iMazing
-AppVersion=3.6.6.0
+AppVersion=3.6.6.1
 AppPublisher=DigiDNA
 AppPublisherURL=https://imazing.com
 AppSupportURL=https://imazing.com/support
@@ -13,7 +13,7 @@ DefaultDirName={pf}\DigiDNA\iMazing
 DefaultGroupName=iMazing
 UninstallDisplayIcon={app}\iMazing.exe
 UninstallDisplayName=iMazing
-OutputBaseFilename=tmpjkogke.tmp
+OutputBaseFilename=tmpidevcf.tmp
 Compression=lzma
 ArchitecturesInstallIn64BitMode=x64 
 DisableDirPage=auto
@@ -351,6 +351,7 @@ Source: "{app}\BouncyCastle.Crypto,2.dll"; DestDir: "{app}"; DestName: "BouncyCa
 Source: "{app}\Colors,2.colorset"; DestDir: "{app}"; DestName: "Colors.colorset"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\ColorSetKit,2.dll"; DestDir: "{app}"; DestName: "ColorSetKit.dll"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\concrt140,2.dll"; DestDir: "{app}"; DestName: "concrt140.dll"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
+Source: "{app}\ConfigEmptyTrashLock"; DestDir: "{app}"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\DDNAInterop,2.dll"; DestDir: "{app}"; DestName: "DDNAInterop.dll"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\DDNAToolKit,2.dll"; DestDir: "{app}"; DestName: "DDNAToolKit.dll"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\DDNAToolKitNET,2.dll"; DestDir: "{app}"; DestName: "DDNAToolKitNET.dll"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
@@ -6470,7 +6471,7 @@ IDP_503=Service temporaily unavailable (503)
 AppName=iMazing
 CompanyName=DigiDNA
 DependenciesDir=iMazing Dependencies
-AppVersion=3.6.6.0
+AppVersion=3.6.6.1
 MSI31Title=Windows Installer 3.1
 dotnet4Title=Microsoft .NET Framework 4.6.2
 UninstallAppleComponentsTitle=iMazing Apple Drivers Checker

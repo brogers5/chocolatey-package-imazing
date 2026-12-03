@@ -4,9 +4,9 @@ $softwareNamePattern = 'iMazing'
 $packageArgs = @{
     packageName    = $env:ChocolateyPackageName
     fileType       = 'EXE'
-    url            = 'https://downloads.imazing.com/windows/iMazing/3.6.6/iMazing_3.6.6.exe'
+    url            = 'https://downloads.imazing.com/windows/iMazing/3.6.6.1/iMazing_3.6.6.1.exe'
     softwareName   = $softwareNamePattern
-    checksum       = 'fc09ba5e75a7b44990117fb55467256e1c9882bd039fa6fb88b1c834990d2be0'
+    checksum       = '71291ef25f3713a6d26ba6f5aaada83c7bfd163eccb404037f94a214277ef84c'
     checksumType   = 'sha256'
     validExitCodes = @(0)
     silentArgs     = "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP- /DONTINSTALLAPPLECOMPONENTS /DONTSTART /LOG=`"$($env:TEMP)\$($packageName).$($env:chocolateyPackageVersion).Install.log"
