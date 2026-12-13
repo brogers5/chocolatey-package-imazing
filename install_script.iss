@@ -2,9 +2,9 @@
 
 [Setup]
 AppName=iMazing
-AppVerName=iMazing 3.6.7.0
+AppVerName=iMazing 3.7.0.0
 AppId=iMazing
-AppVersion=3.6.7.0
+AppVersion=3.7.0.0
 AppPublisher=DigiDNA
 AppPublisherURL=https://imazing.com
 AppSupportURL=https://imazing.com/support
@@ -13,7 +13,7 @@ DefaultDirName={pf}\DigiDNA\iMazing
 DefaultGroupName=iMazing
 UninstallDisplayIcon={app}\iMazing.exe
 UninstallDisplayName=iMazing
-OutputBaseFilename=tmpjishdw.tmp
+OutputBaseFilename=tmptimrz5.tmp
 Compression=lzma
 ArchitecturesInstallIn64BitMode=x64 
 DisableDirPage=auto
@@ -591,6 +591,10 @@ Source: "{app}\Resources\BrowserDocumentsIcon.ico"; DestDir: "{app}\Resources"; 
 Source: "{app}\Resources\BrowserMediaIcon.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\BrowserPicturesIcon.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\BrowserRootIcon.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\Calendar-MultipleSelection-Dark.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\Calendar-MultipleSelection.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\Calendar-NoSelection-Dark.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\Calendar-NoSelection.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\CallStatusOutgoing.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\CallVideoIncoming_Solid_Template.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\CallVideoIncoming_Solid_Template.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
@@ -709,6 +713,8 @@ Source: "{app}\Resources\Dataset-Ringtones.ico"; DestDir: "{app}\Resources"; Fla
 Source: "{app}\Resources\Dataset-Safari.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\Dataset-Storage.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\Dataset-UnifiedLogs.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\Dataset_Storage_Card_Grey.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\Dataset_Storage_Drive_Grey.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\defaultAttachmentIcon.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\DesktopComputerTemplate.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\DownloadTemplate.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
@@ -728,6 +734,8 @@ Source: "{app}\Resources\EmptyState_Contacts-Dark.ico"; DestDir: "{app}\Resource
 Source: "{app}\Resources\EmptyState_Contacts.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\EmptyState_Files-Dark.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\EmptyState_Files.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\EmptyState_GenericMessaging-Dark.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\EmptyState_GenericMessaging.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\EmptyState_Messages-Dark.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\EmptyState_Messages.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\EmptyState_Music-Dark.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
@@ -892,6 +900,7 @@ Source: "{app}\Resources\RepeatOneTemplate.ico"; DestDir: "{app}\Resources"; Fla
 Source: "{app}\Resources\RepeatTemplate.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\SearchButtonTemplate.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\SharedCountBadge.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\SharedURLs.strings"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\ShorlcutBadgeIcon.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\ShuffleTemplate.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\SidebarAccountsIcon.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
@@ -902,9 +911,15 @@ Source: "{app}\Resources\SidebarStorageIcon.ico"; DestDir: "{app}\Resources"; Fl
 Source: "{app}\Resources\SidebarVoiceMailsIcon.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\SidebarWhatsAppIcon.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\SidebarWhatsAppSMBIcon.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\SketchyAndroid-Dark.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\SketchyAndroid.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\SketchyiPad-Dark.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\SketchyiPad.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\SketchyiPhone-Dark.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\SketchyiPhone.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\SketchyiPod-Dark.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\SketchyiPod.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\SketchyVision-Dark.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\SketchyVision.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\SnapshotsConnectorTemplate.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\SpeakerTemplate.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
@@ -933,9 +948,7 @@ Source: "{app}\Resources\ToolbarView-Icons.png"; DestDir: "{app}\Resources"; Fla
 Source: "{app}\Resources\ToolbarView-LargeIcons.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\ToolbarView-List.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\ToolbarView-Tiles.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
-Source: "{app}\Resources\Tour-Connect-Dark.pdf"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\Tour-Connect-Dark.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
-Source: "{app}\Resources\Tour-Connect.pdf"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\Tour-Connect.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\Tour-DeviceDataAndTools-1-Dark.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\Tour-DeviceDataAndTools-1.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
@@ -991,6 +1004,42 @@ Source: "{app}\Resources\WhatsappStatusSent_Stroke_Template.ico"; DestDir: "{app
 Source: "{app}\Resources\WhatsappStatusStarred_Solid_48.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\WhatsappStatusStarred_Solid_Template.ico"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\WhiteCloseButton.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidAlertMobile-Dark.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidAlertMobile.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidErrorConnectionMobile-Dark.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidErrorConnectionMobile.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidFileSharingDailogMobile-Dark.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidFileSharingDailogMobile-loop-Dark.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidFileSharingDailogMobile-loop.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidFileSharingDailogMobile.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidFileSharingDailogMobileSamsung-Dark.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidFileSharingDailogMobileSamsung-loop-Dark.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidFileSharingDailogMobileSamsung-loop.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidFileSharingDailogMobileSamsung.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidFileTransferOffMobile-Dark.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidFileTransferOffMobile-loop-Dark.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidFileTransferOffMobile-loop.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidFileTransferOffMobile.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidSuccessMobile-Dark.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidSuccessMobile-Dark.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidSuccessMobile.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidSuccessMobile.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppBackUpMobile-Dark.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppBackUpMobile-loop-Dark.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppBackUpMobile-loop.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppBackUpMobile.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppChatBackupMobile-Dark.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppChatBackupMobile-loop-Dark.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppChatBackupMobile-loop.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppChatBackupMobile.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppEncryptedBackupMobile-Dark.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppEncryptedBackupMobile-loop-Dark.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppEncryptedBackupMobile-loop.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppEncryptedBackupMobile.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppKeyMobile-Dark.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppKeyMobile-loop-Dark.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppKeyMobile-loop.json"; DestDir: "{app}\Resources"; Flags: ignoreversion 
+Source: "{app}\Resources\WizAndroidWhatsAppKeyMobile.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\WizardActivationRequiered_iPad-Dark.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\WizardActivationRequiered_iPad.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
 Source: "{app}\Resources\WizardActivationRequiered_iPhone-Dark.png"; DestDir: "{app}\Resources"; Flags: ignoreversion 
@@ -1122,8 +1171,11 @@ Source: "{app}\Resources\ar.lproj\WebCoherenceLabels.strings"; DestDir: "{app}\R
 Source: "{app}\Resources\DDNAToolKit\Adobe-CNS1-UCS2"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\Adobe-GB1-UCS2"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\Adobe-Korea1-UCS2"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\AndroidMarketingNames.txt"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\AppInfoQuery.dex"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\AppleTV.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\AppleTV5.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\BulkContentQuery.dex"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.apple-tv-3.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.apple-tv-4.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.apple-tv-4k-3rd.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
@@ -6207,6 +6259,10 @@ Source: "{app}\Manifest Support\org.sveinbjorn.Platypus manifest-support.plist";
 Source: "{app}\Manifest Support\org.videolan.VLC manifest-support.plist"; DestDir: "{app}\Manifest Support"; Flags: ignoreversion 
 Source: "{app}\Manifest Support\uk.co.dataJAR.jamJAR manifest-support.plist"; DestDir: "{app}\Manifest Support"; Flags: ignoreversion 
 Source: "{app}\Manifest Support\us.zoom.config manifest-support.plist"; DestDir: "{app}\Manifest Support"; Flags: ignoreversion 
+Source: "{app}\adb.exe"; DestDir: "{app}"; Flags: restartreplace uninsrestartdelete ignoreversion 
+Source: "{app}\aapt2.exe"; DestDir: "{app}"; Flags: restartreplace uninsrestartdelete ignoreversion 
+Source: "{app}\AdbWinApi.dll"; DestDir: "{app}"; Flags: restartreplace uninsrestartdelete ignoreversion 
+Source: "{app}\AdbWinUsbApi.dll"; DestDir: "{app}"; Flags: restartreplace uninsrestartdelete ignoreversion 
 Source: "{app}\ShellExtiMazingCopyHandler.dll"; DestDir: "{app}"; Flags: restartreplace uninsrestartdelete 
 Source: "{app}\runtimes\win-x86\native\WebView2Loader.dll"; DestDir: "{app}\runtimes\win-x86\native"; Check: "not Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\runtimes\win-x64\native\WebView2Loader.dll"; DestDir: "{app}\runtimes\win-x64\native"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
@@ -6470,7 +6526,7 @@ IDP_503=Service temporaily unavailable (503)
 AppName=iMazing
 CompanyName=DigiDNA
 DependenciesDir=iMazing Dependencies
-AppVersion=3.6.7.0
+AppVersion=3.7.0.0
 MSI31Title=Windows Installer 3.1
 dotnet4Title=Microsoft .NET Framework 4.6.2
 UninstallAppleComponentsTitle=iMazing Apple Drivers Checker
