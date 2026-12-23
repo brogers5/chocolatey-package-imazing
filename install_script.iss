@@ -2,9 +2,9 @@
 
 [Setup]
 AppName=iMazing
-AppVerName=iMazing 3.7.1.0
+AppVerName=iMazing 3.7.2.0
 AppId=iMazing
-AppVersion=3.7.1.0
+AppVersion=3.7.2.0
 AppPublisher=DigiDNA
 AppPublisherURL=https://imazing.com
 AppSupportURL=https://imazing.com/support
@@ -13,7 +13,7 @@ DefaultDirName={pf}\DigiDNA\iMazing
 DefaultGroupName=iMazing
 UninstallDisplayIcon={app}\iMazing.exe
 UninstallDisplayName=iMazing
-OutputBaseFilename=tmppnmkh0.tmp
+OutputBaseFilename=tmpxltpml.tmp
 Compression=lzma
 ArchitecturesInstallIn64BitMode=x64 
 DisableDirPage=auto
@@ -121,6 +121,8 @@ Source: "{app}\Modern-File-Dialogs,1.dll"; DestDir: "{app}"; DestName: "Modern-F
 Source: "{app}\msvcp140,1.dll"; DestDir: "{app}"; DestName: "msvcp140.dll"; Check: "not Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\msvcp140_1,1.dll"; DestDir: "{app}"; DestName: "msvcp140_1.dll"; Check: "not Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\msvcp140_2,1.dll"; DestDir: "{app}"; DestName: "msvcp140_2.dll"; Check: "not Is64BitInstallMode"; Flags: ignoreversion 
+Source: "{app}\msvcp140_atomic_wait,1.dll"; DestDir: "{app}"; DestName: "msvcp140_atomic_wait.dll"; Check: "not Is64BitInstallMode"; Flags: ignoreversion 
+Source: "{app}\msvcp140_codecvt_ids,1.dll"; DestDir: "{app}"; DestName: "msvcp140_codecvt_ids.dll"; Check: "not Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\NetSparkle,1.dll"; DestDir: "{app}"; DestName: "NetSparkle.dll"; Check: "not Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\NetSparkle.UI.WPF,1.dll"; DestDir: "{app}"; DestName: "NetSparkle.UI.WPF.dll"; Check: "not Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\netstandard,1.dll"; DestDir: "{app}"; DestName: "netstandard.dll"; Check: "not Is64BitInstallMode"; Flags: ignoreversion 
@@ -393,6 +395,8 @@ Source: "{app}\Modern-File-Dialogs,2.dll"; DestDir: "{app}"; DestName: "Modern-F
 Source: "{app}\msvcp140,2.dll"; DestDir: "{app}"; DestName: "msvcp140.dll"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\msvcp140_1,2.dll"; DestDir: "{app}"; DestName: "msvcp140_1.dll"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\msvcp140_2,2.dll"; DestDir: "{app}"; DestName: "msvcp140_2.dll"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
+Source: "{app}\msvcp140_atomic_wait,2.dll"; DestDir: "{app}"; DestName: "msvcp140_atomic_wait.dll"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
+Source: "{app}\msvcp140_codecvt_ids,2.dll"; DestDir: "{app}"; DestName: "msvcp140_codecvt_ids.dll"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\NetSparkle,2.dll"; DestDir: "{app}"; DestName: "NetSparkle.dll"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\NetSparkle.UI.WPF,2.dll"; DestDir: "{app}"; DestName: "NetSparkle.UI.WPF.dll"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
 Source: "{app}\netstandard,2.dll"; DestDir: "{app}"; DestName: "netstandard.dll"; Check: "Is64BitInstallMode"; Flags: ignoreversion 
@@ -1179,6 +1183,7 @@ Source: "{app}\Resources\DDNAToolKit\BulkContentQuery.dex"; DestDir: "{app}\Reso
 Source: "{app}\Resources\DDNAToolKit\com.apple.apple-tv-3.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.apple-tv-4.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.apple-tv-4k-3rd.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.apple-tv-4k-4th.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.apple-watch-se-3-1.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.apple-watch-se-3-2.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.apple-watch-series-11-23.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
@@ -1202,11 +1207,22 @@ Source: "{app}\Resources\DDNAToolKit\com.apple.apple-watch-ultra-3-14.png"; Dest
 Source: "{app}\Resources\DDNAToolKit\com.apple.apple-watch-ultra-3-8.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.apple-watch-ultra-4-14.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.apple-watch-ultra-4-8.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.homeaccessory-a-1.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.homeaccessory-a-2.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.homeaccessory-a-3.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.homeaccessory-a-4.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.homeaccessory-b-1.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.homeaccessory-b-2.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.homepod-1.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.homepod-2.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.homepod-2nd-1.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.homepod-2nd-2.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.homepod-mini-1.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.homepod-mini-2-3.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.homepod-mini-2-34.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.homepod-mini-2-36.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.homepod-mini-2-49.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.homepod-mini-2-5.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.homepod-mini-2.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.homepod-mini-7.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.homepod-mini-8.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
@@ -1328,6 +1344,10 @@ Source: "{app}\Resources\DDNAToolKit\com.apple.ipad-mini-a17-6-clear.png"; DestD
 Source: "{app}\Resources\DDNAToolKit\com.apple.ipad-mini-a17-6.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.ipad-mini-a17-7-clear.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.ipad-mini-a17-7.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.ipad-mini-a20-pro-1-clear.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.ipad-mini-a20-pro-1.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.ipad-mini-a20-pro-2-clear.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.ipad-mini-a20-pro-2.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.ipad-mini-black-3g.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.ipad-mini-black-wifi.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.ipad-mini-white-3g.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
@@ -1674,6 +1694,10 @@ Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-air-3-clear.png"; DestDir:
 Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-air-3.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-air-9-clear.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-air-9.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-duo-2-clear.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-duo-2.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-duo-9-clear.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
+Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-duo-9.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-se-2.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-se-aeb1b8.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-se-d6c8b9.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
@@ -1682,10 +1706,6 @@ Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-se-e5bdb5.png"; DestDir: "
 Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-se3-1.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-se3-2.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-se3-6.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
-Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-v68-2-clear.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
-Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-v68-2.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
-Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-v68-9-clear.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
-Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-v68-9.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-x-1-clear.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-x-1.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
 Source: "{app}\Resources\DDNAToolKit\com.apple.iphone-x-2-clear.png"; DestDir: "{app}\Resources\DDNAToolKit"; Flags: ignoreversion 
@@ -6526,7 +6546,7 @@ IDP_503=Service temporaily unavailable (503)
 AppName=iMazing
 CompanyName=DigiDNA
 DependenciesDir=iMazing Dependencies
-AppVersion=3.7.1.0
+AppVersion=3.7.2.0
 MSI31Title=Windows Installer 3.1
 dotnet4Title=Microsoft .NET Framework 4.6.2
 UninstallAppleComponentsTitle=iMazing Apple Drivers Checker
